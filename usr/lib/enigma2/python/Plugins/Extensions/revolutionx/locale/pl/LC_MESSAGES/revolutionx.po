@@ -42,7 +42,7 @@ msgid "Assolutamente VIETATO utilizzare queste liste senza autorizzazione.\n"
 msgstr "Całkowicie ZABRONIONE jest używanie tych list bez pozwolenia.\n"
 
 msgid "Back"
-msgstr "Z powrotem"
+msgstr "Wstecz"
 
 msgid "COULD NOT READ RTMP PACKET:"
 msgstr "NIE MOŻNA ODCZYTAĆ PAKIETU RTMP:"
@@ -66,7 +66,7 @@ msgid "Choose Directory:"
 msgstr "Wybierz katalog:"
 
 msgid "Close"
-msgstr "Zamknąć"
+msgstr "Zamknij"
 
 msgid "Configure Service Player Reference"
 msgstr "Skonfiguruj odwołanie do Service Playera"
@@ -111,7 +111,7 @@ msgid "Empty Cache"
 msgstr "Opróżnij pamięć podręczną"
 
 msgid "Exit"
-msgstr "Wyjście"
+msgstr "Wyjdź"
 
 msgid "Exteplayer3(5002)"
 msgstr ""
@@ -189,7 +189,7 @@ msgid "SERVER RETURNED ERROR:"
 msgstr "SERWER ZWRÓCIŁ BŁĄD:"
 
 msgid "Save"
-msgstr "Ratować"
+msgstr "Zapisz"
 
 msgid "Select"
 msgstr "Wybierać"

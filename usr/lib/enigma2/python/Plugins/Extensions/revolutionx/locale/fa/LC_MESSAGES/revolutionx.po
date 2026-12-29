@@ -212,7 +212,7 @@ msgid "Streamlink(5002)"
 msgstr "Streamlink (5002)"
 
 msgid "The lists created at HOC contain addresses freely and freely found on\n"
-msgstr "فهرست‌های ایجاد شده در HOC حاوی آدرس‌هایی هستند که آزادانه و آزادانه در\n یافت می‌شوند"
+msgstr "فهرست‌های ایجاد شده در HOC حاوی آدرس‌هایی هستند که آزادانه و آزادانه در\n یافت می‌شوند\n"
 
 msgid "The structural reference server for projects released\n"
 msgstr "سرور مرجع ساختاری برای پروژه های منتشر شده\n"

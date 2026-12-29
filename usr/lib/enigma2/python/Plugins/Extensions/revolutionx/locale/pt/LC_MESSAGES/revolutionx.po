@@ -111,7 +111,7 @@ msgid "Empty Cache"
 msgstr "Cache vazio"
 
 msgid "Exit"
-msgstr "Saída"
+msgstr "Sair"
 
 msgid "Exteplayer3(5002)"
 msgstr ""
@@ -189,7 +189,7 @@ msgid "SERVER RETURNED ERROR:"
 msgstr "ERRO RETORNADO NO SERVIDOR:"
 
 msgid "Save"
-msgstr "Salvar"
+msgstr "Guardar"
 
 msgid "Select"
 msgstr "Selecione"

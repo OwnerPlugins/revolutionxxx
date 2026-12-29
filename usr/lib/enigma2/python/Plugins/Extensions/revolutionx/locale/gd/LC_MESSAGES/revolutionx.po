@@ -23,13 +23,13 @@ msgid "+WWW.TIVUSTREAM.COM - WWW.CORVOBOYS.ORG+\n"
 msgstr ""
 
 msgid "=======     SUPPORT ON:   ==========\n"
-msgstr "====== TAIC AIR: =========="
+msgstr "====== TAIC AIR: ==========\n"
 
 msgid "========       WELCOME     ==========\n"
 msgstr "======= FÀILTE =========\n"
 
 msgid "========================================\n"
-msgstr "================================="
+msgstr "=================================\n"
 
 msgid "Absolutely PROHIBITED to use this lists without authorization\n"
 msgstr "Gu tur toirmisgte na liostaichean seo a chleachdadh gun chead\n"

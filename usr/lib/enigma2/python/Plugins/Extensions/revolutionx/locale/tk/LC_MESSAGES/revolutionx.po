@@ -17,28 +17,28 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "%d of %d kBytes"
-msgstr "% d% kBaýt"
+msgstr ""
 
 msgid "+WWW.TIVUSTREAM.COM - WWW.CORVOBOYS.ORG+\n"
-msgstr "+ WWW.TIVUSTREAM.COM - WWW.CORVOBOYS.ORG + \ n"
+msgstr "+ WWW.TIVUSTREAM.COM - WWW.CORVOBOYS.ORG + \n"
 
 msgid "=======     SUPPORT ON:   ==========\n"
-msgstr "======= GÖRNÜŞ: ========== \ n"
+msgstr "======= GÖRNÜŞ: ========== \n"
 
 msgid "========       WELCOME     ==========\n"
-msgstr "======== WELCOME ========== \ n"
+msgstr "======== WELCOME ========== \n"
 
 msgid "========================================\n"
-msgstr "======================================== \ n"
+msgstr "======================================== \n"
 
 msgid "Absolutely PROHIBITED to use this lists without authorization\n"
-msgstr "Bu sanawlary rugsatsyz ulanmak düýbünden gadagan"
+msgstr "Bu sanawlary rugsatsyz ulanmak düýbünden gadagan\n"
 
 msgid "All cache fold are empty!"
 msgstr "Keş bukjasynyň hemmesi boş!"
 
 msgid "Assolutamente VIETATO utilizzare queste liste senza autorizzazione.\n"
-msgstr "Bu sanawlary rugsatsyz ulanmak düýbünden gadagan. \ N."
+msgstr "Bu sanawlary rugsatsyz ulanmak düýbünden gadagan. \\ N.\n"
 
 msgid "Back"
 msgstr "Yzyna"
@@ -77,16 +77,16 @@ msgid "Console"
 msgstr "Konsol"
 
 msgid "DISCLAIMER: \n"
-msgstr "Jedeller: \ n"
+msgstr "Jedeller: \n"
 
 msgid "DOWNLOADED FILE CORRUPTED:"
 msgstr "OWüklenen faýl korrupsiýa:"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Indi täzelenme (% s) gurmak isleýärsiňizmi?"
+msgstr "Indi täzelenme (%s) gurmak isleýärsiňizmi?"
 
 msgid "Do you want to remove %s ?"
-msgstr "% S aýyrmak isleýärsiňizmi?"
+msgstr "%s aýyrmak isleýärsiňizmi?"
 
 msgid "Download Failed !!"
 msgstr "Downloadüklemek şowsuz !!"
@@ -134,7 +134,7 @@ msgid "IPTV(4097)"
 msgstr "IPTV (4097)"
 
 msgid "Il server di riferimento strutturale ai progetti rilasciati\n"
-msgstr "Çykarylan taslamalar üçin gurluş salgy serweri \ n"
+msgstr "Çykarylan taslamalar üçin gurluş salgy serweri \n"
 
 msgid "Install Streamlink first"
 msgstr "Ilki bilen “Streamlink” -i guruň"
@@ -143,7 +143,7 @@ msgid "Is Directory or file not exist"
 msgstr "Katalog ýa-da faýl ýokmy?"
 
 msgid "Le liste create ad HOC contengono indirizzi liberamente e gratuitamente\n"
-msgstr "Hörite döredilen sanawlarda erkin we mugt salgylar bar"
+msgstr "Hörite döredilen sanawlarda erkin we mugt salgylar bar\n"
 
 msgid "MOVIE DOWNLOAD FAILED!"
 msgstr "SÖ! GI OWükläň!"
@@ -152,7 +152,7 @@ msgid "Movie"
 msgstr "Kino"
 
 msgid "NOTA BENE:\n"
-msgstr "ÜNS BERI .: \ N"
+msgstr "ÜNS BERI .: \\ N\n"
 
 msgid "Only VOD Movie allowed or not .ext Filtered!!!"
 msgstr "Diňe VOD filmine rugsat berildi ýa-da ýok .Sekst süzüldi !!!"
@@ -212,10 +212,10 @@ msgid "Streamlink(5002)"
 msgstr "Akym baglanyşygy (5002)"
 
 msgid "The lists created at HOC contain addresses freely and freely found on\n"
-msgstr "HOC-da döredilen sanawlarda erkin we erkin tapylan salgylar bar"
+msgstr "HOC-da döredilen sanawlarda erkin we erkin tapylan salgylar bar\n"
 
 msgid "The structural reference server for projects released\n"
-msgstr "Çykarylan taslamalar üçin gurluş salgy serweri \ n"
+msgstr "Çykarylan taslamalar üçin gurluş salgy serweri \n"
 
 msgid "UNKNOWN ERROR:"
 msgstr "Bilmedik ýalňyşlyk:"
@@ -236,13 +236,13 @@ msgid "check SERVER in config"
 msgstr "konfigurasiýada SERVER-i barlaň"
 
 msgid "is not a source of any stream/flow.\n"
-msgstr "haýsydyr bir akymyň / akymyň çeşmesi däl. \ n"
+msgstr "haýsydyr bir akymyň / akymyň çeşmesi däl. \n"
 
 msgid "non e' fonte di alcun stream/flusso.\n"
-msgstr "haýsydyr bir akymyň çeşmesi däl. \ n"
+msgstr "haýsydyr bir akymyň çeşmesi däl. \n"
 
 msgid "the net and not protected by subscription or subscription.\n"
-msgstr "tor we abunalyk ýa-da abunalyk bilen goralmaýar. \ n"
+msgstr "tor we abunalyk ýa-da abunalyk bilen goralmaýar. \n"
 
 msgid "trovati in rete e non protetti da sottoscrizione o abbonamento.\n"
-msgstr "onlaýn tapyldy we abunalyk ýa-da abunalyk bilen goralmaýar. \ n"
+msgstr "onlaýn tapyldy we abunalyk ýa-da abunalyk bilen goralmaýar. \n"

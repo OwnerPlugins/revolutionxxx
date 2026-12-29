@@ -51,7 +51,7 @@ msgid "Cache folder"
 msgstr "Cache-Ordner"
 
 msgid "Cancel"
-msgstr "Stornieren"
+msgstr "Abbrechen"
 
 msgid "Cancel execution?"
 msgstr "Ausführung abbrechen?"
@@ -111,7 +111,7 @@ msgid "Empty Cache"
 msgstr "Leerer Cache"
 
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 msgid "Exteplayer3(5002)"
 msgstr ""
@@ -213,7 +213,7 @@ msgid "Streamlink(5002)"
 msgstr ""
 
 msgid "The lists created at HOC contain addresses freely and freely found on\n"
-msgstr "Die bei HOC erstellten Listen enthalten Adressen, die frei und frei auf\n zu finden sind"
+msgstr "Die bei HOC erstellten Listen enthalten Adressen, die frei und frei auf\n zu finden sind\n"
 
 msgid "The structural reference server for projects released\n"
 msgstr "Der strukturelle Referenzserver für veröffentlichte Projekte\n"

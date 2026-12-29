@@ -17,28 +17,28 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "%d of %d kBytes"
-msgstr "% d نىڭ% d kBytes"
+msgstr "%d نىڭ%d kBytes"
 
 msgid "+WWW.TIVUSTREAM.COM - WWW.CORVOBOYS.ORG+\n"
-msgstr "+ WWW.TIVUSTREAM.COM - WWW.CORVOBOYS.ORG + \ n"
+msgstr "+ WWW.TIVUSTREAM.COM - WWW.CORVOBOYS.ORG + \n"
 
 msgid "=======     SUPPORT ON:   ==========\n"
-msgstr "======= قوللاش: ========== \ n"
+msgstr "======= قوللاش: ========== \n"
 
 msgid "========       WELCOME     ==========\n"
-msgstr "======== WELCOME ========== \ n"
+msgstr "======== WELCOME ========== \n"
 
 msgid "========================================\n"
-msgstr "======================================== \ n"
+msgstr "======================================== \n"
 
 msgid "Absolutely PROHIBITED to use this lists without authorization\n"
-msgstr "بۇ تىزىملىكلەرنى ئىجازەتسىز ئىشلىتىش چەكلەنگەن \ n"
+msgstr "بۇ تىزىملىكلەرنى ئىجازەتسىز ئىشلىتىش چەكلەنگەن \n"
 
 msgid "All cache fold are empty!"
 msgstr "بارلىق غەملەك قاتلىمى قۇرۇق!"
 
 msgid "Assolutamente VIETATO utilizzare queste liste senza autorizzazione.\n"
-msgstr "بۇ تىزىملىكلەرنى رۇخسەتسىز ئىشلىتىش تامامەن چەكلەنگەن. \ N."
+msgstr "بۇ تىزىملىكلەرنى رۇخسەتسىز ئىشلىتىش تامامەن چەكلەنگەن. \\ N.\n"
 
 msgid "Back"
 msgstr "قايتىش"
@@ -77,16 +77,16 @@ msgid "Console"
 msgstr ""
 
 msgid "DISCLAIMER: \n"
-msgstr "DISCLAIMER: \ n"
+msgstr "DISCLAIMER: \n"
 
 msgid "DOWNLOADED FILE CORRUPTED:"
 msgstr "چۈشۈرۈلگەن ھۆججەتلەر:"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "ھازىر يېڭىلاش (% s) نى قاچىلىماقچىمۇ؟"
+msgstr "ھازىر يېڭىلاش (%s) نى قاچىلىماقچىمۇ؟"
 
 msgid "Do you want to remove %s ?"
-msgstr "% S نى ئۆچۈرمەكچىمۇ؟"
+msgstr "%s نى ئۆچۈرمەكچىمۇ؟"
 
 msgid "Download Failed !!"
 msgstr "چۈشۈرۈش مەغلۇب بولدى !!"
@@ -134,7 +134,7 @@ msgid "IPTV(4097)"
 msgstr "IPTV (4097)"
 
 msgid "Il server di riferimento strutturale ai progetti rilasciati\n"
-msgstr "ئېلان قىلىنغان تۈرلەرنىڭ قۇرۇلما پايدىلىنىش مۇلازىمىتىرى \ n"
+msgstr "ئېلان قىلىنغان تۈرلەرنىڭ قۇرۇلما پايدىلىنىش مۇلازىمىتىرى \n"
 
 msgid "Install Streamlink first"
 msgstr "ئالدى بىلەن Streamlink نى قاچىلاڭ"
@@ -143,7 +143,7 @@ msgid "Is Directory or file not exist"
 msgstr "مۇندەرىجە ياكى ھۆججەت مەۋجۇت ئەمەس"
 
 msgid "Le liste create ad HOC contengono indirizzi liberamente e gratuitamente\n"
-msgstr "مەخسۇس HOC قۇرغان تىزىملىكتە ئادرېسلار ھەقسىز ۋە ھەقسىز"
+msgstr "مەخسۇس HOC قۇرغان تىزىملىكتە ئادرېسلار ھەقسىز ۋە ھەقسىز\n"
 
 msgid "MOVIE DOWNLOAD FAILED!"
 msgstr "كىنو چۈشۈرۈش مەغلۇب بولدى!"
@@ -152,7 +152,7 @@ msgid "Movie"
 msgstr ""
 
 msgid "NOTA BENE:\n"
-msgstr "ئەسكەرتىش: \ n"
+msgstr "ئەسكەرتىش: \n"
 
 msgid "Only VOD Movie allowed or not .ext Filtered!!!"
 msgstr "پەقەت VOD فىلىمى رۇخسەت قىلىنغان ياكى رۇخسەت قىلىنمىغان."
@@ -212,10 +212,10 @@ msgid "Streamlink(5002)"
 msgstr "Streamlink (5002)"
 
 msgid "The lists created at HOC contain addresses freely and freely found on\n"
-msgstr "HOC دا قۇرۇلغان تىزىملىكتە ئەركىن ۋە ئەركىن تېپىلغان ئادرېسلار بار"
+msgstr "HOC دا قۇرۇلغان تىزىملىكتە ئەركىن ۋە ئەركىن تېپىلغان ئادرېسلار بار\n"
 
 msgid "The structural reference server for projects released\n"
-msgstr "ئېلان قىلىنغان تۈرلەرنىڭ قۇرۇلما پايدىلىنىش مۇلازىمىتىرى \ n"
+msgstr "ئېلان قىلىنغان تۈرلەرنىڭ قۇرۇلما پايدىلىنىش مۇلازىمىتىرى \n"
 
 msgid "UNKNOWN ERROR:"
 msgstr "نامەلۇم خاتالىق:"
@@ -236,13 +236,13 @@ msgid "check SERVER in config"
 msgstr "سەپلىمىسىدىكى SERVER نى تەكشۈرۈڭ"
 
 msgid "is not a source of any stream/flow.\n"
-msgstr "ھېچقانداق ئېقىن / ئېقىننىڭ مەنبەسى ئەمەس. \ n"
+msgstr "ھېچقانداق ئېقىن / ئېقىننىڭ مەنبەسى ئەمەس. \n"
 
 msgid "non e' fonte di alcun stream/flusso.\n"
-msgstr "ئۇ ھېچقانداق ئېقىننىڭ مەنبەسى ئەمەس. \ n"
+msgstr "ئۇ ھېچقانداق ئېقىننىڭ مەنبەسى ئەمەس. \n"
 
 msgid "the net and not protected by subscription or subscription.\n"
-msgstr "تور ۋە مۇشتەرىلىك ياكى مۇشتەرىلىك بىلەن قوغدالمايدۇ. \ n"
+msgstr "تور ۋە مۇشتەرىلىك ياكى مۇشتەرىلىك بىلەن قوغدالمايدۇ. \n"
 
 msgid "trovati in rete e non protetti da sottoscrizione o abbonamento.\n"
-msgstr "توردا تېپىلدى ، مۇشتەرىلىك ياكى مۇشتەرىلىك بىلەن قوغدالمىدى. \ n"
+msgstr "توردا تېپىلدى ، مۇشتەرىلىك ياكى مۇشتەرىلىك بىلەن قوغدالمىدى. \n"

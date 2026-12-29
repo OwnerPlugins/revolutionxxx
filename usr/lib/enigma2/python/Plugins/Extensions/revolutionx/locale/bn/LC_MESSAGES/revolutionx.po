@@ -143,7 +143,7 @@ msgid "Is Directory or file not exist"
 msgstr "ডিরেক্টরি বা ফাইল বিদ্যমান নেই"
 
 msgid "Le liste create ad HOC contengono indirizzi liberamente e gratuitamente\n"
-msgstr "বিশেষভাবে HOC তৈরি করা তালিকায় ঠিকানা রয়েছে অবাধে এবং বিনামূল্যে"
+msgstr "বিশেষভাবে HOC তৈরি করা তালিকায় ঠিকানা রয়েছে অবাধে এবং বিনামূল্যে\n"
 
 msgid "MOVIE DOWNLOAD FAILED!"
 msgstr "মুভি ডাউনলোড ব্যর্থ!"
@@ -212,7 +212,7 @@ msgid "Streamlink(5002)"
 msgstr "স্ট্রীমলিংক(5002)"
 
 msgid "The lists created at HOC contain addresses freely and freely found on\n"
-msgstr "HOC-তে তৈরি করা তালিকায় ঠিকানাগুলি অবাধে এবং অবাধে পাওয়া যায়"
+msgstr "HOC-তে তৈরি করা তালিকায় ঠিকানাগুলি অবাধে এবং অবাধে পাওয়া যায়\n"
 
 msgid "The structural reference server for projects released\n"
 msgstr "প্রজেক্টের জন্য স্ট্রাকচারাল রেফারেন্স সার্ভার প্রকাশিত হয়েছে\n"

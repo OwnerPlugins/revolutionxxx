@@ -29,7 +29,7 @@ msgid "========       WELCOME     ==========\n"
 msgstr "======== مرحبًا =========\n"
 
 msgid "========================================\n"
-msgstr "\n=============================================================="
+msgstr "==============================================================\n"
 
 msgid "Absolutely PROHIBITED to use this lists without authorization\n"
 msgstr "يُمنع تمامًا استخدام هذه القوائم بدون تصريح\n"
@@ -167,7 +167,7 @@ msgid "Please select ..."
 msgstr "الرجاء التحديد..."
 
 msgid "Press Ok to select the folder containing the picons files"
-msgstr "اضغط على "موافق" لتحديد المجلد الذي يحتوي على ملفات picons"
+msgstr "اضغط على \"موافق\" لتحديد المجلد الذي يحتوي على ملفات picons"
 
 msgid "Really close without saving settings?"
 msgstr "إغلاق حقا دون حفظ الإعدادات؟"
