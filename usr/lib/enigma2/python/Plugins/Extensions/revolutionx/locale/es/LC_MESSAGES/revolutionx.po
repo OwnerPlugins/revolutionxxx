@@ -66,7 +66,7 @@ msgid "Choose Directory:"
 msgstr "Elija Directorio:"
 
 msgid "Close"
-msgstr "Cerca"
+msgstr "Cerrar"
 
 msgid "Configure Service Player Reference"
 msgstr "Configurar la referencia del reproductor de servicio"
@@ -111,7 +111,7 @@ msgid "Empty Cache"
 msgstr "Vaciar caché"
 
 msgid "Exit"
-msgstr "Salida"
+msgstr "Salir"
 
 msgid "Exteplayer3(5002)"
 msgstr ""
@@ -177,7 +177,7 @@ msgid "Remove"
 msgstr "Eliminar"
 
 msgid "Restart"
-msgstr "Reanudar"
+msgstr "Reiniciar"
 
 msgid "SEGMENTATION FAULT:"
 msgstr "FALLO DE SEGMENTACIÓN:"
@@ -189,7 +189,7 @@ msgid "SERVER RETURNED ERROR:"
 msgstr "ERROR DEVUELTO DEL SERVIDOR:"
 
 msgid "Save"
-msgstr "Ahorrar"
+msgstr "Guardar"
 
 msgid "Select"
 msgstr "Seleccionar"

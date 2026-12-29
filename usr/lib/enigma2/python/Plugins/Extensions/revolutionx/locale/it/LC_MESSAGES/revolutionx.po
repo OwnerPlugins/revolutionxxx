@@ -51,7 +51,7 @@ msgid "Cache folder"
 msgstr "Cartella cache"
 
 msgid "Cancel"
-msgstr "Cancellare"
+msgstr "Annulla"
 
 msgid "Cancel execution?"
 msgstr "Annullare l'esecuzione?"
@@ -66,7 +66,7 @@ msgid "Choose Directory:"
 msgstr "Scegli Directory:"
 
 msgid "Close"
-msgstr "Vicino"
+msgstr "Chiudi"
 
 msgid "Configure Service Player Reference"
 msgstr "Configurare il riferimento del Service Player"
@@ -75,7 +75,7 @@ msgid "Congrats! You already have the latest version..."
 msgstr "Congratulazioni! Hai già l'ultima versione..."
 
 msgid "Console"
-msgstr "Consolle"
+msgstr "Console"
 
 msgid "DISCLAIMER: \n"
 msgstr "NOTA BENE: \n"
@@ -111,7 +111,7 @@ msgid "Empty Cache"
 msgstr "Cache vuota"
 
 msgid "Exit"
-msgstr "Uscita"
+msgstr "Esci"
 
 msgid "Exteplayer3(5002)"
 msgstr ""
@@ -177,7 +177,7 @@ msgid "Remove"
 msgstr "Rimuovere"
 
 msgid "Restart"
-msgstr "Ricomincia"
+msgstr "Riavvia"
 
 msgid "SEGMENTATION FAULT:"
 msgstr "ERRORE DI SEGMENTAZIONE:"

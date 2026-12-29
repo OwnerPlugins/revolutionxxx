@@ -32,7 +32,7 @@ msgid "========================================\n"
 msgstr "=========================================\n"
 
 msgid "Absolutely PROHIBITED to use this lists without authorization\n"
-msgstr "اجازت کے بغیر اس فہرست کو استعمال کرنے کی مکمل ممانعت ہے۔"
+msgstr "اجازت کے بغیر اس فہرست کو استعمال کرنے کی مکمل ممانعت ہے۔\n"
 
 msgid "All cache fold are empty!"
 msgstr "تمام کیشے فولڈ خالی ہیں!"
@@ -143,7 +143,7 @@ msgid "Is Directory or file not exist"
 msgstr "کیا ڈائریکٹری یا فائل موجود نہیں ہے۔"
 
 msgid "Le liste create ad HOC contengono indirizzi liberamente e gratuitamente\n"
-msgstr "خاص طور پر HOC کی بنائی گئی فہرستوں میں پتے آزادانہ اور بلا معاوضہ ہوتے ہیں۔"
+msgstr "خاص طور پر HOC کی بنائی گئی فہرستوں میں پتے آزادانہ اور بلا معاوضہ ہوتے ہیں۔\n"
 
 msgid "MOVIE DOWNLOAD FAILED!"
 msgstr "مووی ڈاؤن لوڈ ناکام!"

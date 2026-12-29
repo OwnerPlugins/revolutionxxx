@@ -143,7 +143,7 @@ msgid "Is Directory or file not exist"
 msgstr "ማውጫ ወይም ፋይል የለም።"
 
 msgid "Le liste create ad HOC contengono indirizzi liberamente e gratuitamente\n"
-msgstr "በተለይ የተፈጠሩት ዝርዝሮች በነጻ እና ከክፍያ ነጻ\n አድራሻዎችን ይይዛሉ"
+msgstr "በተለይ የተፈጠሩት ዝርዝሮች በነጻ እና ከክፍያ ነጻ\n አድራሻዎችን ይይዛሉ\n"
 
 msgid "MOVIE DOWNLOAD FAILED!"
 msgstr "ፊልም ማውረድ አልተሳካም!"
@@ -212,7 +212,7 @@ msgid "Streamlink(5002)"
 msgstr "Streamlink (5002)"
 
 msgid "The lists created at HOC contain addresses freely and freely found on\n"
-msgstr "በHOC የተፈጠሩት ዝርዝሮች በነጻ እና በነፃነት\n ላይ የሚገኙ አድራሻዎችን ይይዛሉ"
+msgstr "በHOC የተፈጠሩት ዝርዝሮች በነጻ እና በነፃነት\n ላይ የሚገኙ አድራሻዎችን ይይዛሉ\n"
 
 msgid "The structural reference server for projects released\n"
 msgstr "የፕሮጀክቶች መዋቅራዊ ማመሳከሪያ አገልጋይ ተለቋል\n"

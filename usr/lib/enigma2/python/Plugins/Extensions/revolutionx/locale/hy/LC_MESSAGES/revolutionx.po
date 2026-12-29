@@ -212,7 +212,7 @@ msgid "Streamlink(5002)"
 msgstr "Streamlink (5002)"
 
 msgid "The lists created at HOC contain addresses freely and freely found on\n"
-msgstr "ՀՕԿ-ում ստեղծված ցուցակները պարունակում են հասցեներ, որոնք ազատ և ազատորեն գտնվում են\n-ում"
+msgstr "ՀՕԿ-ում ստեղծված ցուցակները պարունակում են հասցեներ, որոնք ազատ և ազատորեն գտնվում են\n-ում\n"
 
 msgid "The structural reference server for projects released\n"
 msgstr "Թողարկված նախագծերի կառուցվածքային տեղեկատու սերվերը\n"

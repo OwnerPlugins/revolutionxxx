@@ -23,13 +23,13 @@ msgid "+WWW.TIVUSTREAM.COM - WWW.CORVOBOYS.ORG+\n"
 msgstr ""
 
 msgid "=======     SUPPORT ON:   ==========\n"
-msgstr "======= CEFNOGAETH AR: =========="
+msgstr "======= CEFNOGAETH AR: ==========\n"
 
 msgid "========       WELCOME     ==========\n"
 msgstr "======= CROESO ==========\n"
 
 msgid "========================================\n"
-msgstr "================================"
+msgstr "================================\n"
 
 msgid "Absolutely PROHIBITED to use this lists without authorization\n"
 msgstr "GWAHARDDWYD yn llwyr i ddefnyddio'r rhestrau hyn heb awdurdodiad\n"

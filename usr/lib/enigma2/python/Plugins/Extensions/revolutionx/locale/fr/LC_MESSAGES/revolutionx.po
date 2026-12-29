@@ -42,7 +42,7 @@ msgid "Assolutamente VIETATO utilizzare queste liste senza autorizzazione.\n"
 msgstr "Il est absolument INTERDIT d'utiliser ces listes sans autorisation.\n"
 
 msgid "Back"
-msgstr "Dos"
+msgstr "Retour"
 
 msgid "COULD NOT READ RTMP PACKET:"
 msgstr "IMPOSSIBLE DE LIRE LE PAQUET RTMP :"
@@ -111,7 +111,7 @@ msgid "Empty Cache"
 msgstr "Cache vide"
 
 msgid "Exit"
-msgstr "Sortie"
+msgstr "Quitter"
 
 msgid "Exteplayer3(5002)"
 msgstr "Extplayer3 (5002)"
@@ -177,7 +177,7 @@ msgid "Remove"
 msgstr "Retirer"
 
 msgid "Restart"
-msgstr "Redémarrage"
+msgstr "Redémarrer"
 
 msgid "SEGMENTATION FAULT:"
 msgstr "DÉFAUT DE SEGMENTATION :"
@@ -189,7 +189,7 @@ msgid "SERVER RETURNED ERROR:"
 msgstr "ERREUR RETOURNÉE PAR LE SERVEUR :"
 
 msgid "Save"
-msgstr "Sauvegarder"
+msgstr "Enregistrer"
 
 msgid "Select"
 msgstr "Sélectionner"

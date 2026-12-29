@@ -17,28 +17,28 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 msgid "%d of %d kBytes"
-msgstr "% d kBytes ର% d"
+msgstr "%d kBytes ର%d"
 
 msgid "+WWW.TIVUSTREAM.COM - WWW.CORVOBOYS.ORG+\n"
-msgstr "+ WWW.TIVUSTREAM.COM - WWW.CORVOBOYS.ORG + \ n"
+msgstr "+ WWW.TIVUSTREAM.COM - WWW.CORVOBOYS.ORG + \n"
 
 msgid "=======     SUPPORT ON:   ==========\n"
-msgstr "======= ସମର୍ଥନ ଅନ୍: ========== \ n"
+msgstr "======= ସମର୍ଥନ ଅନ୍: ========== \n"
 
 msgid "========       WELCOME     ==========\n"
-msgstr "======== WELCOME ========== \ n"
+msgstr "======== WELCOME ========== \n"
 
 msgid "========================================\n"
-msgstr "======================================== \ n"
+msgstr "======================================== \n"
 
 msgid "Absolutely PROHIBITED to use this lists without authorization\n"
-msgstr "ବିନା ଅନୁମତିରେ ଏହି ତାଲିକାଗୁଡ଼ିକୁ ବ୍ୟବହାର କରିବାକୁ ସମ୍ପୂର୍ଣ୍ଣ ନିଷେଧ |"
+msgstr "ବିନା ଅନୁମତିରେ ଏହି ତାଲିକାଗୁଡ଼ିକୁ ବ୍ୟବହାର କରିବାକୁ ସମ୍ପୂର୍ଣ୍ଣ ନିଷେଧ |\n"
 
 msgid "All cache fold are empty!"
 msgstr "ସମସ୍ତ କ୍ୟାଚ୍ ଫୋଲ୍ଡ ଖାଲି ଅଛି!"
 
 msgid "Assolutamente VIETATO utilizzare queste liste senza autorizzazione.\n"
-msgstr "ବିନା ଅନୁମତିରେ ଏହି ତାଲିକାଗୁଡ଼ିକୁ ବ୍ୟବହାର କରିବା ସମ୍ପୂର୍ଣ୍ଣ ନିଷେଧ | \ n"
+msgstr "ବିନା ଅନୁମତିରେ ଏହି ତାଲିକାଗୁଡ଼ିକୁ ବ୍ୟବହାର କରିବା ସମ୍ପୂର୍ଣ୍ଣ ନିଷେଧ | \n"
 
 msgid "Back"
 msgstr "ପଛକୁ"
@@ -77,16 +77,16 @@ msgid "Console"
 msgstr "କନସୋଲ୍"
 
 msgid "DISCLAIMER: \n"
-msgstr "ପ୍ରତିକାର: \ n"
+msgstr "ପ୍ରତିକାର: \n"
 
 msgid "DOWNLOADED FILE CORRUPTED:"
 msgstr "ଡାଉନଲୋଡ୍ ଫାଇଲ୍ କର୍ପଟେଡ୍:"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "ଆପଣ ବର୍ତ୍ତମାନ ଅଦ୍ୟତନ (% s) ସଂସ୍ଥାପନ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?"
+msgstr "ଆପଣ ବର୍ତ୍ତମାନ ଅଦ୍ୟତନ (%s) ସଂସ୍ଥାପନ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?"
 
 msgid "Do you want to remove %s ?"
-msgstr "ଆପଣ% s ଅପସାରଣ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?"
+msgstr "ଆପଣ%s ଅପସାରଣ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?"
 
 msgid "Download Failed !!"
 msgstr "ଡାଉନଲୋଡ୍ ବିଫଳ !!"
@@ -134,7 +134,7 @@ msgid "IPTV(4097)"
 msgstr "IPTV (4097)"
 
 msgid "Il server di riferimento strutturale ai progetti rilasciati\n"
-msgstr "ପ୍ରକାଶିତ ପ୍ରକଳ୍ପଗୁଡ଼ିକ ପାଇଁ ଗଠନମୂଳକ ରେଫରେନ୍ସ ସର୍ଭର \ n"
+msgstr "ପ୍ରକାଶିତ ପ୍ରକଳ୍ପଗୁଡ଼ିକ ପାଇଁ ଗଠନମୂଳକ ରେଫରେନ୍ସ ସର୍ଭର \n"
 
 msgid "Install Streamlink first"
 msgstr "ପ୍ରଥମେ ଷ୍ଟ୍ରିମ୍ ଲିଙ୍କ୍ ସଂସ୍ଥାପନ କରନ୍ତୁ |"
@@ -143,7 +143,7 @@ msgid "Is Directory or file not exist"
 msgstr "ଡିରେକ୍ଟୋରୀ କିମ୍ବା ଫାଇଲ୍ ବିଦ୍ୟମାନ ନାହିଁ |"
 
 msgid "Le liste create ad HOC contengono indirizzi liberamente e gratuitamente\n"
-msgstr "ନିର୍ଦ୍ଦିଷ୍ଟ ଭାବରେ HOC ସୃଷ୍ଟି ହୋଇଥିବା ତାଲିକାଗୁଡ଼ିକ ମୁକ୍ତ ଏବଂ ମାଗଣାରେ ଠିକଣା ଧାରଣ କରିଥାଏ |"
+msgstr "ନିର୍ଦ୍ଦିଷ୍ଟ ଭାବରେ HOC ସୃଷ୍ଟି ହୋଇଥିବା ତାଲିକାଗୁଡ଼ିକ ମୁକ୍ତ ଏବଂ ମାଗଣାରେ ଠିକଣା ଧାରଣ କରିଥାଏ |\n"
 
 msgid "MOVIE DOWNLOAD FAILED!"
 msgstr "ଚଳଚ୍ଚିତ୍ର ଡାଉନଲୋଡ୍ ବିଫଳ!"
@@ -152,7 +152,7 @@ msgid "Movie"
 msgstr "ଚଳଚ୍ଚିତ୍ର"
 
 msgid "NOTA BENE:\n"
-msgstr "ଦୟାକରି ଟିପ୍ପଣୀ: \ n"
+msgstr "ଦୟାକରି ଟିପ୍ପଣୀ: \n"
 
 msgid "Only VOD Movie allowed or not .ext Filtered!!!"
 msgstr "କେବଳ VOD ଚଳଚ୍ଚିତ୍ର ଅନୁମୋଦିତ କି ନୁହେଁ .ଏକ୍ସ ଫିଲ୍ଟର୍ !!!"
@@ -212,10 +212,10 @@ msgid "Streamlink(5002)"
 msgstr "ଷ୍ଟ୍ରିମ୍ ଲିଙ୍କ୍ (5002)"
 
 msgid "The lists created at HOC contain addresses freely and freely found on\n"
-msgstr "HOC ରେ ସୃଷ୍ଟି ହୋଇଥିବା ତାଲିକାଗୁଡ଼ିକ ମୁକ୍ତ ଭାବରେ ଏବଂ n ରେ ମିଳୁଥିବା ଠିକଣାଗୁଡ଼ିକୁ ଧାରଣ କରିଥାଏ |"
+msgstr "HOC ରେ ସୃଷ୍ଟି ହୋଇଥିବା ତାଲିକାଗୁଡ଼ିକ ମୁକ୍ତ ଭାବରେ ଏବଂ n ରେ ମିଳୁଥିବା ଠିକଣାଗୁଡ଼ିକୁ ଧାରଣ କରିଥାଏ |\n"
 
 msgid "The structural reference server for projects released\n"
-msgstr "ପ୍ରକାଶିତ ପ୍ରକଳ୍ପଗୁଡ଼ିକ ପାଇଁ ଗଠନମୂଳକ ରେଫରେନ୍ସ ସର୍ଭର \ n"
+msgstr "ପ୍ରକାଶିତ ପ୍ରକଳ୍ପଗୁଡ଼ିକ ପାଇଁ ଗଠନମୂଳକ ରେଫରେନ୍ସ ସର୍ଭର \n"
 
 msgid "UNKNOWN ERROR:"
 msgstr "ଅଜ୍ଞାତ ତ୍ରୁଟି:"
@@ -236,13 +236,13 @@ msgid "check SERVER in config"
 msgstr "କନଫିଗରେ SERVER ଯାଞ୍ଚ କରନ୍ତୁ |"
 
 msgid "is not a source of any stream/flow.\n"
-msgstr "କ stream ଣସି ଷ୍ଟ୍ରିମ୍ / ପ୍ରବାହର ଉତ୍ସ ନୁହେଁ | \ n"
+msgstr "କ stream ଣସି ଷ୍ଟ୍ରିମ୍ / ପ୍ରବାହର ଉତ୍ସ ନୁହେଁ | \n"
 
 msgid "non e' fonte di alcun stream/flusso.\n"
-msgstr "ଏହା କ any ଣସି ସ୍ରୋତର ଉତ୍ସ ନୁହେଁ | \ n"
+msgstr "ଏହା କ any ଣସି ସ୍ରୋତର ଉତ୍ସ ନୁହେଁ | \n"
 
 msgid "the net and not protected by subscription or subscription.\n"
-msgstr "ନେଟ୍ ଏବଂ ସଦସ୍ୟତା କିମ୍ବା ସଦସ୍ୟତା ଦ୍ୱାରା ସୁରକ୍ଷିତ ନୁହେଁ | \ n"
+msgstr "ନେଟ୍ ଏବଂ ସଦସ୍ୟତା କିମ୍ବା ସଦସ୍ୟତା ଦ୍ୱାରା ସୁରକ୍ଷିତ ନୁହେଁ | \n"
 
 msgid "trovati in rete e non protetti da sottoscrizione o abbonamento.\n"
-msgstr "ଅନଲାଇନ୍ ମିଳିଲା ଏବଂ ସଦସ୍ୟତା କିମ୍ବା ସଦସ୍ୟତା ଦ୍ୱାରା ସୁରକ୍ଷିତ ନୁହେଁ | \ n"
+msgstr "ଅନଲାଇନ୍ ମିଳିଲା ଏବଂ ସଦସ୍ୟତା କିମ୍ବା ସଦସ୍ୟତା ଦ୍ୱାରା ସୁରକ୍ଷିତ ନୁହେଁ | \n"

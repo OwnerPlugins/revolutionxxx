@@ -18,28 +18,28 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 msgid "%d of %d kBytes"
-msgstr "%д од %д кбајта"
+msgstr "%d од %d кбајта"
 
 msgid "+WWW.TIVUSTREAM.COM - WWW.CORVOBOYS.ORG+\n"
-msgstr "+ВВВ.ТИВУСТРЕАМ.ЦОМ - ВВВ.ЦОРВОБОИС.ОРГ+\н"
+msgstr "+ВВВ.ТИВУСТРЕАМ.ЦОМ - ВВВ.ЦОРВОБОИС.ОРГ+\\н\n"
 
 msgid "=======     SUPPORT ON:   ==========\n"
-msgstr "======= ПОДРШКА УКЉУЧЕНА: ===========\н"
+msgstr "======= ПОДРШКА УКЉУЧЕНА: ===========\\н\n"
 
 msgid "========       WELCOME     ==========\n"
-msgstr "======== ДОБРОДОШЛИ ============\н"
+msgstr "======== ДОБРОДОШЛИ ============\\н\n"
 
 msgid "========================================\n"
-msgstr "==========================================\н"
+msgstr "==========================================\\н\n"
 
 msgid "Absolutely PROHIBITED to use this lists without authorization\n"
-msgstr "Апсолутно ЗАБРАЊЕНО користити ове листе без овлашћења\н"
+msgstr "Апсолутно ЗАБРАЊЕНО користити ове листе без овлашћења\\н\n"
 
 msgid "All cache fold are empty!"
 msgstr "Сви кеш преклопници су празни!"
 
 msgid "Assolutamente VIETATO utilizzare queste liste senza autorizzazione.\n"
-msgstr "Апсолутно је ЗАБРАЊЕНО користити ове листе без дозволе.\н"
+msgstr "Апсолутно је ЗАБРАЊЕНО користити ове листе без дозволе.\\н\n"
 
 msgid "Back"
 msgstr "Назад"
@@ -78,16 +78,16 @@ msgid "Console"
 msgstr "Конзола"
 
 msgid "DISCLAIMER: \n"
-msgstr "ОДДРИЦАЊЕ ОДГОВОРНОСТИ: \н"
+msgstr "ОДДРИЦАЊЕ ОДГОВОРНОСТИ: \\н\n"
 
 msgid "DOWNLOADED FILE CORRUPTED:"
 msgstr "ПРЕУЗЕТА ДАТОТЕКА ОШТЕЋЕНА:"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Да ли желите да инсталирате ажурирање ( %с ) сада?"
+msgstr "Да ли желите да инсталирате ажурирање ( %s ) сада?"
 
 msgid "Do you want to remove %s ?"
-msgstr "Да ли желите да уклоните %с?"
+msgstr "Да ли желите да уклоните %s?"
 
 msgid "Download Failed !!"
 msgstr "Преузимање није успело!!"
@@ -135,7 +135,7 @@ msgid "IPTV(4097)"
 msgstr "ИПТВ(4097)"
 
 msgid "Il server di riferimento strutturale ai progetti rilasciati\n"
-msgstr "Структурни референтни сервер за објављене пројекте\н"
+msgstr "Структурни референтни сервер за објављене пројекте\\н\n"
 
 msgid "Install Streamlink first"
 msgstr "Прво инсталирајте Стреамлинк"
@@ -144,7 +144,7 @@ msgid "Is Directory or file not exist"
 msgstr "Да ли директоријум или датотека не постоји"
 
 msgid "Le liste create ad HOC contengono indirizzi liberamente e gratuitamente\n"
-msgstr "Листе креиране посебно ХОЦ садрже адресе слободно и бесплатно\н"
+msgstr "Листе креиране посебно ХОЦ садрже адресе слободно и бесплатно\\н\n"
 
 msgid "MOVIE DOWNLOAD FAILED!"
 msgstr "ПРЕУЗИМАЊЕ ФИЛМОВА НЕУСПЕШНО!"
@@ -153,7 +153,7 @@ msgid "Movie"
 msgstr "Филм"
 
 msgid "NOTA BENE:\n"
-msgstr "НАПОМЕНА:\н"
+msgstr "НАПОМЕНА:\\н\n"
 
 msgid "Only VOD Movie allowed or not .ext Filtered!!!"
 msgstr "Дозвољен или не само ВОД филм .ект Филтеред!!!"
@@ -213,10 +213,10 @@ msgid "Streamlink(5002)"
 msgstr "Стреамлинк(5002)"
 
 msgid "The lists created at HOC contain addresses freely and freely found on\n"
-msgstr "Листе креиране у ХОЦ-у садрже адресе које се слободно и слободно налазе на\н"
+msgstr "Листе креиране у ХОЦ-у садрже адресе које се слободно и слободно налазе на\\н\n"
 
 msgid "The structural reference server for projects released\n"
-msgstr "Објављен структурални референтни сервер за пројекте\н"
+msgstr "Објављен структурални референтни сервер за пројекте\\н\n"
 
 msgid "UNKNOWN ERROR:"
 msgstr "НЕПОЗНАТА ГРЕШКА:"
@@ -237,13 +237,13 @@ msgid "check SERVER in config"
 msgstr "проверите СЕРВЕР у конфигурацији"
 
 msgid "is not a source of any stream/flow.\n"
-msgstr "није извор било каквог тока/тока.\н"
+msgstr "није извор било каквог тока/тока.\\н\n"
 
 msgid "non e' fonte di alcun stream/flusso.\n"
-msgstr "није извор ниједног тока.\н"
+msgstr "није извор ниједног тока.\\н\n"
 
 msgid "the net and not protected by subscription or subscription.\n"
-msgstr "мреже и није заштићен претплатом или претплатом.\н"
+msgstr "мреже и није заштићен претплатом или претплатом.\\н\n"
 
 msgid "trovati in rete e non protetti da sottoscrizione o abbonamento.\n"
-msgstr "пронађено на мрежи и није заштићено претплатом или претплатом.\н"
+msgstr "пронађено на мрежи и није заштићено претплатом или претплатом.\\н\n"
