@@ -27,4 +27,5 @@ jobs:
       - name: Run Ruff
         run: |
           cd usr/lib/enigma2/python/Plugins/Extensions/revolutionx
-          ruff check .
+          # only real errors: the default rules of new Ruff versions also fail on style
+          ruff check . --select E4,E7,E9,F
