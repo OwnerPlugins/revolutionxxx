@@ -56,7 +56,7 @@ if ! command -v wget >/dev/null 2>&1; then
     esac
 fi
 
-if python --version 2>&1 | grep -q '^Python 3\.'; then
+if (python --version || python3 --version) 2>&1 | grep -q '^Python 3\.'; then
     echo "Python3 image detected"
     PYTHON="PY3"
     Packagesix="python3-six"
@@ -131,7 +131,7 @@ elif [ -d "$TMPPATH/revolutionxxx-main/usr" ]; then
 else
     echo "Could not find plugin files in extracted archive"
     echo "Available directories in tmp:"
-    find "$TMPPATH" -type d | head -10
+    find "$TMPPATH" -type d | head -n 10
     cleanup
     exit 1
 fi
@@ -142,7 +142,7 @@ echo "Verifying installation..."
 if [ -d "$PLUGINPATH" ] && [ -n "$(ls -A "$PLUGINPATH" 2>/dev/null)" ]; then
     echo "Plugin directory found and not empty: $PLUGINPATH"
     echo "Contents:"
-    ls -la "$PLUGINPATH/" | head -10
+    ls -la "$PLUGINPATH/" | head -n 10
 else
     echo "Plugin installation failed or directory is empty!"
     cleanup
@@ -156,7 +156,7 @@ FILE="/etc/image-version"
 box_type=$(head -n 1 /etc/hostname 2>/dev/null || echo "Unknown")
 distro_value=$(grep '^distro=' "$FILE" 2>/dev/null | awk -F '=' '{print $2}')
 distro_version=$(grep '^version=' "$FILE" 2>/dev/null | awk -F '=' '{print $2}')
-python_vers=$(python --version 2>&1)
+python_vers=$( (python --version || python3 --version) 2>&1 | grep '^Python' | head -n 1)
 
 cat <<EOF
 
@@ -165,7 +165,7 @@ cat <<EOF
 #                developed by LULULLA                   #
 #               https://corvoboys.org                   #
 #########################################################
-#           your Device will RESTART Now                #
+#       Please RESTART the GUI manually to use it       #
 #########################################################
 ^^^^^^^^^^Debug information:
 BOX MODEL: $box_type
